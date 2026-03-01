@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sadiq Ahmed - Freelance Photography</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">📸</span>
+                <span>Sadiq</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="gradient-circle circle-1"></div>
+            <div class="gradient-circle circle-2"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Moments That <span class="highlight">Matter</span></h1>
+                <p class="hero-subtitle">Capturing authentic emotions, creating timeless memories through the lens</p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">View Portfolio</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1502764613149-7f3d4ee6df12?w=400&h=500&fit=crop" alt="Sadiq Ahmed">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Work</h2>
+                <p class="section-description">Explore a selection of my best work across different categories</p>
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="portrait">Portrait</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+                <button class="filter-btn" data-filter="landscape">Landscape</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <!-- Portfolio Items -->
+                <div class="gallery-item" data-category="portrait">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop" alt="Professional Portraits">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Professional Portraits</h3>
+                                <p>Studio Photography</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1519671482677-e0e99c331169?w=500&h=500&fit=crop" alt="Wedding Photography">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Wedding Coverage</h3>
+                                <p>Special Moments</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="landscape">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&h=500&fit=crop" alt="Landscape Photography">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Landscapes</h3>
+                                <p>Nature & Scenery</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="commercial">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&h=500&fit=crop" alt="Commercial Photography">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Product Shots</h3>
+                                <p>Commercial</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="portrait">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=500&h=500&fit=crop" alt="Studio Portraits">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Studio Sessions</h3>
+                                <p>Professional Headshots</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1501195479271-c24194cd5827?w=500&h=500&fit=crop" alt="Event Photography">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Corporate Events</h3>
+                                <p>Professional Coverage</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="lifestyle">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1507371341519-b57e5d5e2d8b?w=500&h=500&fit=crop" alt="Lifestyle Photography">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Lifestyle</h3>
+                                <p>Candid Moments</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="portrait">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=500&h=500&fit=crop" alt="Fashion Photography">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Fashion</h3>
+                                <p>Editorial & Lookbooks</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="commercial">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=500&h=500&fit=crop" alt="Food Photography">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Food & Beverage</h3>
+                                <p>Commercial</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="landscape">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1506714550531-5fbf80fcdb16?w=500&h=500&fit=crop" alt="Travel Photography">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Travel</h3>
+                                <p>Destination Photography</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500&h=500&fit=crop" alt="Birthday Photography">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Celebrations</h3>
+                                <p>Special Occasions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="lifestyle">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1516655855035-d3b3a3a285a2?w=500&h=500&fit=crop" alt="Architecture Photography">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Architecture</h3>
+                                <p>Structural Beauty</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Services</h2>
+                <p class="section-description">Professional photography packages tailored to your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Portrait Photography</h3>
+                    <p>Professional headshots and portrait sessions. Perfect for professionals, families, and personal branding.</p>
+                    <ul class="service-list">
+                        <li>Studio & outdoor sessions</li>
+                        <li>Professional retouching</li>
+                        <li>Digital & printed copies</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Wedding Photography</h3>
+                    <p>Capture your special day with emotional, candid moments and beautiful compositions.</p>
+                    <ul class="service-list">
+                        <li>Full-day coverage</li>
+                        <li>Engagement sessions</li>
+                        <li>Album & album design</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-calendar"></i>
+                    </div>
+                    <h3>Event Photography</h3>
+                    <p>Corporate events, conferences, and celebrations documented professionally.</p>
+                    <ul class="service-list">
+                        <li>Unlimited shots</li>
+                        <li>Same-day previews</li>
+                        <li>Quick turnaround</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>Commercial Photography</h3>
+                    <p>Product photography, real estate, and commercial content creation.</p>
+                    <ul class="service-list">
+                        <li>Product styling</li>
+                        <li>Multiple angles & settings</li>
+                        <li>Commercial licensing</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Landscape & Travel</h3>
+                    <p>Stunning landscape and destination photography perfect for travel and exploration.</p>
+                    <ul class="service-list">
+                        <li>Golden hour sessions</li>
+                        <li>Location scouting</li>
+                        <li>Fine art prints</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3>Photo Editing</h3>
+                    <p>Professional editing and retouching to enhance your images.</p>
+                    <ul class="service-list">
+                        <li>Color correction</li>
+                        <li>Background removal</li>
+                        <li>Batch processing</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1502764613149-7f3d4ee6df12?w=400&h=500&fit=crop" alt="Sadiq Ahmed - Photographer">
+                        <div class="image-badge">10+ Years Experience</div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">About Sadiq</h2>
+                    <p class="about-intro">I'm a passionate freelance photographer dedicated to capturing authentic moments that tell your unique story.</p>
+                    
+                    <p>With over 10 years of professional experience, I've had the privilege of working with individuals, families, and brands to create stunning visual narratives. My journey in photography has been driven by a genuine love for composition, light, and human connection.</p>
+                    
+                    <p>Every project is an opportunity to blend technical expertise with creative vision, ensuring that every photograph resonates with emotion and authenticity. I believe the best photography happens when clients feel comfortable and inspired.</p>
+                    
+                    <div class="stats-grid">
+                        <div class="stat">
+                            <h4>500+</h4>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h4>1000+</h4>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="stat">
+                            <h4>10+</h4>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h4>50+</h4>
+                            <p>Awards Won</p>
+                        </div>
+                    </div>
+                    
+                    <div class="skills">
+                        <h3>Specializations</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">Portrait</span>
+                            <span class="skill-tag">Wedding</span>
+                            <span class="skill-tag">Events</span>
+                            <span class="skill-tag">Commercial</span>
+                            <span class="skill-tag">Landscape</span>
+                            <span class="skill-tag">Retouching</span>
+                            <span class="skill-tag">Storytelling</span>
+                            <span class="skill-tag">Editing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's Create Something</h2>
+                <p class="section-description">Ready to bring your vision to life? Get in touch!</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p class="contact-intro">Have a project in mind? I'd love to hear about it. Reach out through any of these channels.</p>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Phone</h4>
+                            <p><a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Email</h4>
+                            <p><a href="mailto:hello@sadiqahmed.com">hello@sadiqahmed.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Location</h4>
+                            <p>New York, NY, USA</p>
+                        </div>
+                    </div>
+
+                    <div class="response-time">
+                        <i class="fas fa-clock"></i>
+                        <p><strong>Response Time:</strong> 24 hours</p>
+                    </div>
+
+                    <div class="social-links">
+                        <p>Follow me on social media</p>
+                        <div class="social-icons">
+                            <a href="#" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link" title="Facebook"><i class="fab fa-facebook"></i></a>
+                            <a href="#" class="social-link" title="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">Select Service Type</option>
+                            <option value="portrait">Portrait Photography</option>
+                            <option value="wedding">Wedding Photography</option>
+                            <option value="events">Event Photography</option>
+                            <option value="commercial">Commercial Photography</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tell me about your project..." rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <p class="form-note">I'll get back to you within 24 hours</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Sadiq Ahmed. All rights reserved. | Professional Freelance Photography</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
